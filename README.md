@@ -1,6 +1,6 @@
 # Közgáz tanulóstúdió
 
-Statikus, magyar nyelvű felkészítő a közgazdaságtan **második zárthelyijéhez (ZH2)**. A tananyag a 7–11. leckét foglalja össze saját megfogalmazásban; a leckénként rendezett összefoglalók mellett tanulókártyák, magyarázatos teszt, számolási gyakorló, kereshető fogalomtár és képletgyűjtemény található.
+Statikus, magyar nyelvű felkészítő a közgazdaságtan **második zárthelyijéhez (ZH2)**. A tananyag a 7–11. leckét foglalja össze saját megfogalmazásban; a leckénként rendezett összefoglalók mellett tanulókártyák, magyarázatos teszt, számolási gyakorló, kereshető fogalomtár és képletgyűjtemény található. Az oldal sötét móddal indul; a fejléc gombjával világos módra válthatsz.
 
 ## A ZH1 külön marad
 
@@ -18,6 +18,6 @@ Helyi előnézethez a repository gyökeréből futtatható egy egyszerű statiku
 
 ## Haladás és forrásanyag
 
-A tanult leckék, ismert kártyák, ismétlendő lapok és teszteredmények a böngésző `localStorage` tárhelyén, ezen az eszközön maradnak. A **Haladás törlése** gomb eltávolítja a mentett ZH2-állapotot.
+A tanult leckék, ismert kártyák, ismétlendő lapok, teszteredmények és a színmód választása a böngésző `localStorage` tárhelyén, ezen az eszközön maradnak. A **Haladás törlése** gomb eltávolítja a mentett ZH2-állapotot.
 
 A PDF-eket a repository nem tartalmazza. A weboldal rövid, saját megfogalmazású tanulási kivonatot és önellenőrző feladatokat közöl a 7–11. lecke témáiból.

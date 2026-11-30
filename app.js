@@ -67,6 +67,33 @@
 
   const state = loadState();
 
+  function applyTheme(theme) {
+    const isDark = theme === "dark";
+    document.documentElement.dataset.theme = isDark ? "dark" : "light";
+    $("themeToggle").setAttribute("aria-pressed", String(isDark));
+    $("themeToggle").setAttribute("aria-label", isDark ? "Váltás világos módra" : "Váltás sötét módra");
+    $("themeToggleIcon").textContent = isDark ? "☀" : "☾";
+    $("themeToggleLabel").textContent = isDark ? "Világos mód" : "Sötét mód";
+  }
+
+  let savedTheme = "dark";
+  try {
+    const themePreference = window.localStorage.getItem("kozg-zh2-theme-v1");
+    if (themePreference === "light" || themePreference === "dark") savedTheme = themePreference;
+  } catch (error) {
+    savedTheme = "dark";
+  }
+  applyTheme(savedTheme);
+  $("themeToggle").addEventListener("click", function () {
+    const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    applyTheme(nextTheme);
+    try {
+      window.localStorage.setItem("kozg-zh2-theme-v1", nextTheme);
+    } catch (error) {
+      announce("A témabeállítás csak ezen az oldalletöltésen marad meg.");
+    }
+  });
+
   function announce(message) {
     const liveMessage = $("liveMessage");
     liveMessage.textContent = message;
