@@ -86,8 +86,8 @@ h1, h2, h3 { font-family: Manrope, "Segoe UI", sans-serif; }
 .progress-stats small { margin-top: 3px; color: var(--muted); font-size: 8px; white-space: nowrap; }
 .progress-stats i { width: 1px; height: 28px; background: var(--line); }
 
-main { padding: 0 max(5vw, calc((100vw - 1200px) / 2)); }
-.screen { padding: 63px 0 28px; }
+main { padding: 0; }
+.screen { width: calc(100% - 10vw); max-width: 1200px; margin: 0 auto; padding: 63px 0 28px; }
 .screen.active { display: block; }
 .section-heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 26px; }
 .section-heading h2 { margin: 0 0 8px; font-size: clamp(25px, 3vw, 32px); letter-spacing: -.045em; }
@@ -190,7 +190,7 @@ main { padding: 0 max(5vw, calc((100vw - 1200px) / 2)); }
 .glossary-item dd, .formula-item p { margin: 0; color: #66746d; font-size: 10px; line-height: 1.6; }
 .formula-expression { display: block; margin-bottom: 4px; color: var(--green-dark); font: 700 12px Manrope, sans-serif; }
 .empty-search { padding: 15px 0; color: var(--muted); font-size: 10px; }
-.privacy-note { display: flex; align-items: center; gap: 13px; margin: 28px 0 47px; padding: 15px 17px; background: #fff; border: 1px solid var(--line); border-radius: 10px; }
+.privacy-note { display: flex; align-items: center; gap: 13px; width: calc(100% - 10vw); max-width: 1200px; margin: 28px auto 47px; padding: 15px 17px; background: #fff; border: 1px solid var(--line); border-radius: 10px; }
 .privacy-icon { display: grid; place-items: center; flex: 0 0 34px; height: 34px; background: #f4f4ec; border-radius: 10px; color: #7d8059; font-size: 16px; }
 .privacy-note p { flex: 1; margin: 0; color: #657269; font-size: 9px; line-height: 1.65; }
 .privacy-note strong { color: var(--ink); }
@@ -211,7 +211,6 @@ main { padding: 0 max(5vw, calc((100vw - 1200px) / 2)); }
   .hero { grid-template-columns: minmax(0, 1fr) 340px; gap: 30px; padding: 57px 5vw 74px; }
   .progress-strip { margin-right: 5vw; margin-left: 5vw; gap: 18px; padding: 18px; }
   .progress-label { min-width: 200px; }
-  main { padding-right: 5vw; padding-left: 5vw; }
 }
 @media (max-width: 680px) {
   .site-header { height: auto; min-height: 66px; padding: 12px 4vw 0; flex-wrap: wrap; gap: 7px; }
